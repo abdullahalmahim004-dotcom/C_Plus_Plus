@@ -1,0 +1,34 @@
+#include <bits/stdc++.h>
+using namespace std;
+int main()
+{
+    for (int i = 0; i < 100000; i++)
+    {
+        string str;
+        getline(cin, str);
+        sort(str.begin(), str.end());
+        for (int j = 0; j < str.length(); j++)
+        {
+            if (str[j] != ' ')
+            cout << str[j];
+        }
+        cout << endl;
+    }
+    return 0;
+}
+
+// int freq[26]={0};
+// for(int i=0;i<str.length();i++)
+// {
+//     freq[str[i]-'a']++;
+// }
+// for(int i=0;i<26;i++)
+// {
+//     if(freq[i]>0)
+//     {
+//         for(int j=0;j<freq[i];j++)
+//         {
+//             cout<< (char)(i+'a')<<endl;
+//         }
+//     }
+// }
